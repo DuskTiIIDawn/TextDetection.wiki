@@ -1,4 +1,4 @@
-# Welcome to the TextDetection wiki!
+#  TextDetection
 
 ## This small code can read the all files in a particular folder and Convert them to CSV .
 
